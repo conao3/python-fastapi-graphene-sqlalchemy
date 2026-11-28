@@ -1,4 +1,8 @@
-# FastAPI + Graphene + SQLAlchemy
+<p align="center"><img src="docs/assets/banner.png" alt="python-fastapi-graphene-sqlalchemy: A small example of FastAPI, Graphene and SQLAlchemy to build GraphQL and REST APIs" width="880"></p>
+<p align="center"><strong>A small example of FastAPI, Graphene and SQLAlchemy to build GraphQL and REST APIs</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/python-fastapi-graphene-sqlalchemy" alt="License"></a> <a href="https://github.com/conao3/python-fastapi-graphene-sqlalchemy/stargazers"><img src="https://img.shields.io/github/stars/conao3/python-fastapi-graphene-sqlalchemy?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#features">Features</a> | <a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+<h1>python-fastapi-graphene-sqlalchemy</h1>
 
 A lightweight Python application demonstrating how to integrate FastAPI with GraphQL (via Graphene) and SQLAlchemy ORM for building modern APIs backed by PostgreSQL.
 
