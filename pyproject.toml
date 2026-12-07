@@ -12,7 +12,7 @@ graphene = "^2.1.9"
 graphene-sqlalchemy = "^2.3.0"
 fastapi = "^0.165.0"
 python-dotenv = "^1.2.4"
-pydantic-settings = "2.16.3"
+pydantic-settings = "2.16.4"
 
 [tool.poetry.dev-dependencies]
 uvicorn = "^0.55.0"
